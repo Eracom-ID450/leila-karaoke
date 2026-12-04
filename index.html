@@ -6,15 +6,49 @@
     <title>Leïla – PAS MA FAUTE</title>
     <style>
       body {
-        background-color: #df0d0d;
-        color: #ffffff;
-        font-family: Arial, sans-serif;
-        margin: 0;
-        padding: 20px;
+        font-family: system-ui;
+        background-color: rgb(0, 0, 0);
+        color: red;
+      }
+
+      /* all lines visible, current one highlighted */
+      .karaoke .karaoke-line {
+        font-size: 1.5rem;
+        margin: 0.4em 0;
+        transition:
+          opacity 0.2s,
+          color 0.2s;
+      }
+
+      .karaoke .karaoke-line {
+        color: rgb(50, 0, 0);
+      }
+
+      .karaoke .karaoke-past {
+        color: rgb(91, 0, 0);
+        opacity: 0.5;
+      }
+
+      .karaoke .karaoke-current {
+        opacity: 1;
+        font-weight: bold;
+        color: rgb(199, 0, 0);
       }
     </style>
   </head>
   <body>
     <h1>PROJET SUPER DE LEÏLA HERRMANN</h1>
+    <main id="stage"></main>
+
+    <script src="karaoke.js"></script>
+
+    <script type="module">
+      const k = new Karaoke(document.getElementById("stage"), {
+        compressWhitespace: true,
+        oneLine: false,
+      });
+      await k.load("PAS MA FAUTE.lrc");
+      k.play();
+    </script>
   </body>
 </html>
