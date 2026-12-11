@@ -3,8 +3,8 @@
 @import url("https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap");
 
 .karaoke-yhchi {
-  background: #fff;
-  color: #000;
+  background: #000000;
+  color: #ff1111;
 }
 
 .karaoke-yhchi .karaoke-lines {
@@ -19,7 +19,7 @@
 .karaoke-yhchi .karaoke-line {
   display: none;
   margin: 0;
-  font-family: "Google Sans", sans-serif;
+  font-family: "Google Sans", sans-serif, bold;
   font-size: 10vh;
   line-height: 1.1;
   text-align: center;
