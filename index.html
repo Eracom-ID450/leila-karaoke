@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>yhchi — words</title>
-    <link rel="stylesheet" href="yhchi/karaoke-yhchi.css" />
+    <link rel="stylesheet" href="karaoke-yhchi.css" />
     <style>
       body {
         margin: 0;
@@ -17,13 +17,13 @@
   </head>
   <body>
     <main id="stage"></main>
-    <script src="yhchi/karaoke.js"></script>
-    <script src="yhchi/karaoke-yhchi.js"></script>
+    <script src="karaoke.js"></script>
+    <script src="karaoke-yhchi.js"></script>
     <script>
       const k = new Karaoke("#stage");
-      k.use("yhchi");
+      k.use("yhchi", { backgrounds: "images/", ext: "png" });
       k.loop = true;
-      k.load("yhchi/words_pasmafaute.json");
+      k.load("PASMAFAUTE.lrc");
       k.play();
       k.pauseOnClick();
     </script>

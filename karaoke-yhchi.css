@@ -48,3 +48,12 @@
 .karaoke-yhchi-lines .karaoke-syllable.karaoke-future {
   opacity: 0.2;
 }
+
+/* image de fond du mot en cours (sous les paroles) */
+.karaoke-yhchi .karaoke-yhchi-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
